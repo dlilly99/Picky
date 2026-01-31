@@ -1,0 +1,70 @@
+.camera-section {
+  margin-bottom: 30px;
+}
+
+video {
+  width: 100%;
+  max-width: 640px;
+  border-radius: 15px;
+  display: block;
+  margin: 0 auto 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.controls {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.controls button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+#capture-btn {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+#capture-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+#capture-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+#reset-btn {
+  background: #f44336;
+  color: white;
+}
+
+#reset-btn:hover {
+  background: #d32f2f;
+  transform: translateY(-2px);
+}
+
+#download-btn {
+  background: #4caf50;
+  color: white;
+}
+
+#download-btn:hover:not(:disabled) {
+  background: #45a049;
+  transform: translateY(-2px);
+}
+
+#download-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
